@@ -4,7 +4,7 @@ import { Box, Paper, Typography } from '@mui/material'
 export default function ShirtCard({shirtObj}) {
 
     const [imgSrc, setImgSrc] = useState(shirtObj.img);
-    const logo = 'src/assets/bb10klogo.png';
+    const logo = '/img/bb10klogo.png';
 
     return(
         <Box sx={{

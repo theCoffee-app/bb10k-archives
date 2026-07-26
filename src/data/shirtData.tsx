@@ -15,12 +15,6 @@ export const bb10kShirtData: Shirt[] = Array.from({ length: totalYears }, (_, in
   return {
     id: index + 1, // IDs will start at 1 and increment
     year: currentYear,
-    img: `src/assets/${currentYear}.png` 
+    img: `/img/shirts/${currentYear}.png` 
   }
 })
-
-// export const bb10kShirtData: Shirt[] = [
-//   {id: 1, year: 1980, img: "src/assets/1980s.png" },
-//   {id: 2, year: 1984, img: "src/assets/1984.png" },  
-//   {id: 3, year: 1986, img: "src/assets/1986.png" },  
-// ]

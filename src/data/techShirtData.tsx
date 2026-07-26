@@ -15,6 +15,6 @@ export const techShirtData: TechShirt[] = Array.from({ length: totalYears }, (_,
   return {
     id: index + 1 + 'tech', // IDs will start at 1 and increment
     year: currentYear,
-    img: `src/assets/tech/${currentYear}.png` 
+    img: `/img/tech/${currentYear}.png` 
   };
 })
