@@ -15,6 +15,6 @@ export const sub40Data: sub40Shirt[] = Array.from({ length: totalYears }, (_, in
   return {
     id: index + 1 + 'sub40', // IDs will start at 1 and increment
     year: currentYear,
-    img: `src/assets/sub40/${currentYear}.png` 
+    img: `/img/sub40/${currentYear}.png` 
   };
 })
